@@ -1,0 +1,14 @@
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\bin\Debug\net8.0\CustomListProject.exe
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\bin\Debug\net8.0\CustomListProject.deps.json
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\bin\Debug\net8.0\CustomListProject.runtimeconfig.json
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\bin\Debug\net8.0\CustomListProject.dll
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\bin\Debug\net8.0\CustomListProject.pdb
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.AssemblyInfoInputs.cache
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.AssemblyInfo.cs
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.csproj.CoreCompileInputs.cache
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.dll
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\refint\CustomListProject.dll
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.pdb
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\CustomListProject.genruntimeconfig.cache
+C:\Users\mehemmed\source\repos\CustomListProject\CustomListProject\obj\Debug\net8.0\ref\CustomListProject.dll
